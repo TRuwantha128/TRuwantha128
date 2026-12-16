@@ -35,7 +35,7 @@ const tharindu = {
 };
 ```
 
-- 🔭 Currently building **[Wayamba Procurement](https://github.com/TRuwantha128/Wayamba-Procurement)** — a Next.js procurement system with supplier & security modules, Dockerised and deployed on Vercel
+- 🔭 Currently building **[Wayamba Procurement](https://github.com/TRuwantha128/Wayamba-Procument)** — a Next.js procurement system with supplier & security modules, Dockerised and deployed on Vercel
 - 🌱 Deepening my work in **Java, JavaScript and Dart**
 - 👯 Open to collaborating on **open-source projects**
 - 💬 Ask me about **HTML, CSS, JavaScript, PHP, Python, Java, C**
@@ -91,7 +91,7 @@ const tharindu = {
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=TRuwantha128&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&title_color=36BCF7&icon_color=36BCF7&text_color=c9d1d9&bg_color=0d1117" alt="GitHub Stats"/>
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=TRuwantha128&show_icons=true&count_private=true&hide_border=true&title_color=36BCF7&icon_color=36BCF7&text_color=c9d1d9&bg_color=0d1117" alt="GitHub Stats"/>
 <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=TRuwantha128&layout=compact&langs_count=8&hide_border=true&title_color=36BCF7&text_color=c9d1d9&bg_color=0d1117" alt="Top Languages"/>
 
 <br/>
@@ -99,12 +99,6 @@ const tharindu = {
 <img height="165" src="https://streak-stats.demolab.com?user=TRuwantha128&hide_border=true&background=0d1117&stroke=36BCF7&ring=36BCF7&fire=36BCF7&currStreakLabel=36BCF7&sideLabels=c9d1d9&dates=8b949e&currStreakNum=c9d1d9&sideNums=c9d1d9" alt="Streak"/>
 
 <br/><br/>
-
-<img src="https://github-profile-trophy.vercel.app/?username=TRuwantha128&theme=darkhub&no-frame=true&no-bg=true&column=7&margin-w=8" alt="Trophies"/>
-
-<br/>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=TRuwantha128&theme=tokyo-night&hide_border=true&bg_color=0d1117&color=36BCF7&line=36BCF7&point=ffffff&area=true" alt="Activity Graph" width="100%"/>
 
 </div>
 
@@ -114,8 +108,8 @@ const tharindu = {
 
 <div align="center">
 
-<a href="https://github.com/TRuwantha128/Wayamba-Procurement">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=TRuwantha128&repo=Wayamba-Procurement&hide_border=true&title_color=36BCF7&icon_color=36BCF7&text_color=c9d1d9&bg_color=0d1117" alt="Wayamba Procurement"/>
+<a href="https://github.com/TRuwantha128/Wayamba-Procument">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=TRuwantha128&repo=Wayamba-Procument&hide_border=true&title_color=36BCF7&icon_color=36BCF7&text_color=c9d1d9&bg_color=0d1117" alt="Wayamba Procurement"/>
 </a>
 <a href="https://github.com/TRuwantha128/Typer-Game">
   <img src="https://github-readme-stats.vercel.app/api/pin/?username=TRuwantha128&repo=Typer-Game&hide_border=true&title_color=36BCF7&icon_color=36BCF7&text_color=c9d1d9&bg_color=0d1117" alt="Typer Game"/>
