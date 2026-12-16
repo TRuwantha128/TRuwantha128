@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=190&section=header&text=Tharindu%20Ruwantha&fontColor=ffffff&fontSize=48&fontAlignY=36&desc=Mobile%20%26%20Web%20Application%20Developer%20%E2%80%A2%20BSc%20(Hons)%20Computer%20Science&descAlignY=57&descSize=15&animation=fadeIn" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=190&section=header&text=Tharindu%20Ruwantha&fontColor=ffffff&fontSize=48&fontAlignY=36&desc=Mobile%20and%20Web%20Application%20Developer%20%E2%80%A2%20BSc%20(Hons)%20Computer%20Science&descAlignY=57&descSize=15&animation=fadeIn" alt="Tharindu Ruwantha" width="100%" />
 
 <a href="mailto:tharinduruwantha128@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Email"/></a>
 <a href="https://dev.to/truwantha128"><img src="https://img.shields.io/badge/DEV.to-0A0A0A?style=flat-square&logo=devdotto&logoColor=white" alt="DEV"/></a>
